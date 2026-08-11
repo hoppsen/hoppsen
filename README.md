@@ -19,7 +19,7 @@
 
 ## Projects
 
-- 💬 [posthog-ios-support-chat](https://github.com/hoppsen/posthog-ios-support-chat) — in-app support chat for iOS on [PostHog Support](https://posthog.com/docs/support/start-here). (Unofficial; built while [mobile SDK support](https://github.com/PostHog/posthog/issues/56771) is still open.)
+- 💬 [posthog-ios-support-chat](https://github.com/hoppsen/posthog-ios-support-chat) — in-app support chat for iOS on [PostHog Support](https://posthog.com/docs/support/start-here). (Unofficial; waiting for official [mobile SDK support](https://github.com/PostHog/posthog/issues/56771))
 - 🪸 [reefctl](https://reefctl.com) — management platform for [OpenClaw](https://openclaw.ai) instances. (Closed source; open-sourcing once the rough edges are gone.)
 - 🛠️ [macos-setup](https://github.com/hoppsen/macos-setup) — zero-to-productive laptop bootstrap.
 - 🐚 [dotfiles](https://github.com/hoppsen/dotfiles) — shell, editor, and tool configs I actually use.
