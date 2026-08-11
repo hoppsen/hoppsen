@@ -17,7 +17,7 @@
 
 > 17 years building products — native iOS at scale, consumer apps with 100k+ users, multi-agent systems in production. Now deep in applied AI and the tooling around it.
 
-## Latest Projects
+## Projects
 
 - 💬 [posthog-ios-support-chat](https://github.com/hoppsen/posthog-ios-support-chat) — in-app support chat for iOS on [PostHog Support](https://posthog.com/docs/support/start-here). (Unofficial; built while [mobile SDK support](https://github.com/PostHog/posthog/issues/56771) is still open.)
 - 🪸 [reefctl](https://reefctl.com) — management platform for [OpenClaw](https://openclaw.ai) instances. (Closed source; open-sourcing once the rough edges are gone.)
